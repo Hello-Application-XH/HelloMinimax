@@ -129,3 +129,6 @@ npm run dev
 ## 免责声明
 
 仅供学习研究，禁止商用。逆向 API 不稳定，建议去 [MiniMax 官方](https://platform.minimaxi.com) 付费使用。
+
+学AI,上L站! 感谢LINUX DO社区的支持.
+linux.do
