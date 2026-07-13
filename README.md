@@ -1,5 +1,5 @@
 # HelloMinimax
-
+![认可linux.do](https://ld.xh.do/ld-badge.svg)
 把 MiniMax Agent 网页版变为兼容 OpenAI / Gemini / Claude 的 API，部署在 Cloudflare Workers 上。
 
 ## 准备
